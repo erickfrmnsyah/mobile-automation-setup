@@ -11,6 +11,10 @@ class LoginPage {
         return $('android=new UiSelector().text("LOGIN")')
     }
 
+    get errorMessage() {
+        return $('//*[@content-desc="test-Error message"]//android.widget.TextView')
+    }
+
     get productsTitle() {
         return $('android=new UiSelector().text("PRODUCTS")')
     }

@@ -2,7 +2,8 @@ exports.config = {
     runner: 'local',
     port: 4723,
     specs: [
-        './test/specs/**/*.js'
+        './test/specs/login.spec.js',
+        './test/specs/home.spec.js'
     ],
     exclude: [
     ],
@@ -67,7 +68,14 @@ exports.config = {
     // Test reporter for stdout.
     // The only one supported by default is 'dot'
     // see also: https://webdriver.io/docs/dot-reporter
-    reporters: ['spec'],
+    reporters: [
+        'spec',
+        ['allure', {
+            outputDir: './reports/allure-results',
+            disableWebdriverStepsReporting: true,
+            disableWebdriverScreenshotsReporting: false,
+        }]
+    ],
 
     // Options to be passed to Mocha.
     // See the full list at http://mochajs.org/

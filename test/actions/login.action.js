@@ -19,6 +19,15 @@ export class LoginAction {
         await this.tapLogin()
     }
 
+    async waitForErrorMessage() {
+        return await loginPage.errorMessage.isDisplayed()
+    }
+
+    async getErrorMessageText() {
+         console.log(await loginPage.errorMessage.selector)
+        return await loginPage.errorMessage.getText()
+    }
+
     async waitForProducts() {
         await loginPage.productsTitle.waitForDisplayed({ timeout: 10000 })
         return await loginPage.productsTitle.isDisplayed()
