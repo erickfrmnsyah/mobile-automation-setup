@@ -2,14 +2,17 @@ import loginPage from '../pageobjects/login.page'
 
 export class LoginAction {
     async enterUsername(username) {
+        await loginPage.usernameInput.waitForDisplayed({ timeout: 10000 })
         await loginPage.usernameInput.setValue(username)
     }
 
     async enterPassword(password) {
+        await loginPage.passwordInput.waitForDisplayed({ timeout: 10000 })
         await loginPage.passwordInput.setValue(password)
     }
 
     async tapLogin() {
+        await loginPage.loginButton.waitForDisplayed({ timeout: 10000 })
         await loginPage.loginButton.click()
     }
 
@@ -20,11 +23,11 @@ export class LoginAction {
     }
 
     async waitForErrorMessage() {
+        await loginPage.errorMessage.waitForDisplayed({ timeout: 10000 })
         return await loginPage.errorMessage.isDisplayed()
     }
 
     async getErrorMessageText() {
-         console.log(await loginPage.errorMessage.selector)
         return await loginPage.errorMessage.getText()
     }
 

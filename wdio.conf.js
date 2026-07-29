@@ -3,7 +3,9 @@ exports.config = {
     port: 4723,
     specs: [
         './test/specs/login.spec.js',
-        './test/specs/home.spec.js'
+        './test/specs/product.spec.js',
+        './test/specs/cart.spec.js',
+        './test/specs/checkout.spec.js'
     ],
     exclude: [
     ],

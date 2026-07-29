@@ -1,0 +1,1 @@
+{"uuid":"4c5ac42f-30aa-4ed7-b00b-28fb2e78e234","name":"\"before all\" hook in \"{root}\"","children":["4f340819-63fa-431a-9ffc-e4a4e53829b1"],"befores":[{"status":"passed","statusDetails":{},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1785130549062,"name":"\"before all\" hook in \"{root}\"","stop":1785130549063}],"afters":[]}

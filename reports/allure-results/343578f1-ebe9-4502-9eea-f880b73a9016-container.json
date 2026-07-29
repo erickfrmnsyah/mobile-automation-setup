@@ -1,0 +1,1 @@
+{"uuid":"343578f1-ebe9-4502-9eea-f880b73a9016","name":"\"before all\" hook for Login Feature","children":["4a6d5aa1-0246-49c9-8f42-5b23c881d3d8"],"befores":[{"status":"passed","statusDetails":{},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1785127159133,"name":"\"before all\" hook for Login Feature","stop":1785127159893}],"afters":[]}

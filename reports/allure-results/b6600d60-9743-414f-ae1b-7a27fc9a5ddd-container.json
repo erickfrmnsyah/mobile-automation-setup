@@ -1,0 +1,1 @@
+{"uuid":"b6600d60-9743-414f-ae1b-7a27fc9a5ddd","name":"\"before all\" hook for Cart Feature","children":["2bd68278-5aa5-4f19-84ac-66e86c844c75"],"befores":[{"status":"passed","statusDetails":{},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1785129526109,"name":"\"before all\" hook for Cart Feature","stop":1785129532219}],"afters":[]}

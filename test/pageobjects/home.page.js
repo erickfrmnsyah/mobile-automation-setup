@@ -1,51 +1,18 @@
-class homePage{
-    get filterButton() {
-        return $('android=new UiSelector().className("android.widget.ImageView").instance(5)')
-    }
+import productPage from './product.page';
 
-    get burgerMenuButton(){
-        return $('android=new UiSelector().className("android.widget.ImageView").instance(1)')
-    }
-
-    get filterCard() {
-        return $('android=new UiSelector().className("android.view.ViewGroup").instance(3)')
-    }
-
-    get CancelButton() {
-        return $('android=new UiSelector().text("Cancel")')
-    }
-
-    get closeMenu() {
-        return $('android=new UiSelector().description("test-Close")')
-    }
-
-    get logoutButton() {
-        return $('android=new UiSelector().description("test-LOGOUT")')
-    }
-
-        get sortNameAZ() {
-        return $('android=new UiSelector().text("Name (A to Z)")')
-    }
-
-    get sortNameZA() {
-        return $('android=new UiSelector().text("Name (Z to A)")')
-    }
-
-    get sortPriceLowHigh() {
-        return $('android=new UiSelector().text("Price (low to high)")')
-    }
-
-    get sortPriceHighLow() {
-        return $('android=new UiSelector().text("Price (high to low)")')
-    }
-
-    get firstProductName() {
-        return $('(//android.widget.TextView[@content-desc="test-Item title"])[1]')
-    }
-
-    get firstProductPrice() {
-    return $('(//android.widget.TextView[@content-desc="test-Price"])[1]')
-}
+class HomePage {
+    get filterButton() { return productPage.filterButton }
+    get burgerMenuButton() { return productPage.burgerMenuButton }
+    get filterCard() { return productPage.filterCard }
+    get CancelButton() { return productPage.cancelButton }
+    get closeMenu() { return productPage.closeMenu }
+    get logoutButton() { return productPage.logoutButton }
+    get sortNameAZ() { return productPage.sortNameAZ }
+    get sortNameZA() { return productPage.sortNameZA }
+    get sortPriceLowHigh() { return productPage.sortPriceLowHigh }
+    get sortPriceHighLow() { return productPage.sortPriceHighLow }
+    get firstProductName() { return productPage.firstProductName }
+    get firstProductPrice() { return productPage.firstProductPrice }
 }
 
-export default new homePage()
+export default new HomePage()

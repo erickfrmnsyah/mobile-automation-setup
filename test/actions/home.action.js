@@ -1,65 +1,20 @@
-import homePage from '../pageobjects/home.page'
+import productAction from './product.action'
 
 export class HomeAction {
-    async isOnHomePage() {
-        await homePage.filterButton.waitForDisplayed({ timeout: 10000 })
-        return await homePage.filterButton.isDisplayed()
-    }
-    
-    async isCardVisible() {
-        await homePage.filterCard.waitForDisplayed({ timeout: 10000 })
-        return await homePage.filterCard.isDisplayed()
-    }
-
-    async isLogoutVisible() {
-        await homePage.logoutButton.waitForDisplayed({ timeout: 10000 })
-        return await homePage.logoutButton.isDisplayed()
-    }
-
-    async tapFilter() {
-        await homePage.filterButton.click()
-    }
-
-    async tapCancel() {
-        await homePage.CancelButton.click()
-    }
-
-    async tapBurgerMenu() {
-        await homePage.burgerMenuButton.click()
-    }
-
-    async tapCloseMenu() {
-        await homePage.closeMenu.click()
-    }
-
-    async tapLogout() {
-        await homePage.logoutButton.click()
-    }
-
-     async selectNameAZ() {
-        await homePage.sortNameAZ.click()
-    }
-
-    async selectNameZA() {
-        await homePage.sortNameZA.click()
-    }
-
-    async selectPriceLowHigh() {
-        await homePage.sortPriceLowHigh.click()
-    }
-
-    async selectPriceHighLow() {
-        await homePage.sortPriceHighLow.click()
-    }
-
-    async getFirstProductName() {
-        return await homePage.firstProductName.getText()
-    }
-
-    async getFirstProductPrice() {
-    return await homePage.firstProductPrice.getText()
-    }
-
+    async isOnHomePage() { return productAction.isOnHomePage() }
+    async isCardVisible() { return productAction.isCardVisible() }
+    async isLogoutVisible() { return productAction.isLogoutVisible() }
+    async tapFilter() { return productAction.tapFilter() }
+    async tapCancel() { return productAction.tapCancel() }
+    async tapBurgerMenu() { return productAction.tapBurgerMenu() }
+    async tapCloseMenu() { return productAction.tapCloseMenu() }
+    async tapLogout() { return productAction.tapLogout() }
+    async selectNameAZ() { return productAction.selectNameAZ() }
+    async selectNameZA() { return productAction.selectNameZA() }
+    async selectPriceLowHigh() { return productAction.selectPriceLowHigh() }
+    async selectPriceHighLow() { return productAction.selectPriceHighLow() }
+    async getFirstProductName() { return productAction.getFirstProductName() }
+    async getFirstProductPrice() { return productAction.getFirstProductPrice() }
 }
 
 export default new HomeAction()

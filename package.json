@@ -1,10 +1,14 @@
 {
   "name": "mobile-test",
   "version": "1.0.0",
-  "description": "",
+  "description": "Mobile automation testing using WebdriverIO and Appium",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "wdio run ./wdio.conf.js",
+    "test:login": "wdio run ./wdio.conf.js --spec ./test/specs/login.spec.js",
+    "test:product": "wdio run ./wdio.conf.js --spec ./test/specs/product.spec.js",
+    "test:cart": "wdio run ./wdio.conf.js --spec ./test/specs/cart.spec.js",
+    "test:checkout": "wdio run ./wdio.conf.js --spec ./test/specs/checkout.spec.js",
     "wdio": "wdio run ./wdio.conf.js",
     "allure:clean": "rimraf reports/allure-results reports/allure-report",
     "allure:generate": "npx allure generate reports/allure-results -o reports/allure-report --clean",
